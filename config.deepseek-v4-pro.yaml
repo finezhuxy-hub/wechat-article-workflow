@@ -1,0 +1,38 @@
+channel:
+  name: 环境分析化学
+  author: Sean
+  account_display_name: 环境分析化学
+
+ai:
+  provider: deepseek
+  model: deepseek-v4-pro
+  base_url: https://api.deepseek.com
+  api_key_env: DEEPSEEK_API_KEY
+  prompt_file: Prompt_article_interpretation.md
+  temperature: 0.2
+  max_input_chars: 350000
+
+article:
+  title_prefix_journal: true
+  max_wechat_title_chars: 64
+  need_open_comment: 1
+  only_fans_can_comment: 0
+  style_color: "#1f7ed0"
+  line_height: 1.6
+  reference_label: 原文索引
+  disclaimer: 本推送仅用于学术交流。如有侵权或错误，请联系删除或修改。
+  source_url_required: true
+  enforce_paragraph_length: true
+  paragraph_min_chars: 250
+  paragraph_max_chars: 350
+  paragraph_repair_min_ratio: 0.8
+  paragraph_validation_retries: 2
+  figure_review_required: true
+  max_wechat_title_bytes: 0
+  max_wechat_digest_bytes: 64
+
+wechat:
+  appid_env: WECHAT_APPID
+  appsecret_env: WECHAT_APPSECRET
+  push_to_draft_by_default: false
+  publish_by_default: false

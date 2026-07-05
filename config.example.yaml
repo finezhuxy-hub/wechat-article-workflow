@@ -1,0 +1,50 @@
+channel:
+  name: 环境分析化学
+  author: Sean
+  account_display_name: 环境分析化学
+
+ai:
+  provider: deepseek
+  # 当前默认使用 DeepSeek V4 Flash。
+  model: deepseek-v4-flash
+  base_url: https://api.deepseek.com
+  api_key_env: DEEPSEEK_API_KEY
+  # 如需改用豆包/火山方舟，将上面四项改为：
+  # provider: doubao
+  # 默认豆包模型：Doubao Seed 2.0 Pro；方舟 API 调用使用具体模型 ID：
+  # model: doubao-seed-2-0-pro-260215
+  # base_url: https://ark.cn-beijing.volces.com/api/v3
+  # api_key_env: ARK_API_KEY
+  # response_format_json: false
+  prompt_file: Prompt_article_interpretation.md
+  temperature: 0.2
+  max_input_chars: 350000
+
+article:
+  title_prefix_journal: true
+  max_wechat_title_chars: 64
+  need_open_comment: 1
+  only_fans_can_comment: 0
+  style_color: "#1f7ed0"
+  line_height: 1.6
+  reference_label: 原文索引
+  disclaimer: 本推送仅用于学术交流。如有侵权或错误，请联系删除或修改。
+  source_url_required: true
+  enforce_paragraph_length: true
+  paragraph_min_chars: 250
+  paragraph_max_chars: 350
+  # 段落写作目标仍为 250-350 字；只有低于最低字数该比例时才强制返工。
+  paragraph_repair_min_ratio: 0.8
+  paragraph_validation_retries: 2
+  # 有正文 Figure 时，推送草稿前必须显式加 --confirm-figure-crops。
+  figure_review_required: true
+  # 0 表示标题只按可见字符数限制，不按 UTF-8 字节数截断。
+  max_wechat_title_bytes: 0
+  max_wechat_digest_bytes: 64
+
+wechat:
+  # 不要把真实密钥写入本文件；用环境变量。
+  appid_env: WECHAT_APPID
+  appsecret_env: WECHAT_APPSECRET
+  push_to_draft_by_default: false
+  publish_by_default: false

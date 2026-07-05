@@ -1,0 +1,26 @@
+# Secrets and local-only configuration
+.env
+.env.*
+!.env.example
+
+# Local agent/runtime state
+.agents/
+AGENTS.md.md
+
+# Generated workflow outputs
+outputs/
+
+# Input papers are user-provided and should not be committed
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

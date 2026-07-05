@@ -1,0 +1,4 @@
+读取当前仓库的 AGENTS.md
+读取当前仓库的 wechat_article_workflow.py
+读取当前仓库的 Prompt_article_interpretation.md
+阅读以下pdf文献，生成公众号推文，推送到草稿箱。按照项目主控文档中的要求，调用subagent完成图片剪裁工作，与文献解读同时进行。
