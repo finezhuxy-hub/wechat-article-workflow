@@ -120,5 +120,4 @@ python .\wechat_article_workflow.py `
 - `config.example.yaml`：公开配置样例。
 - `config.deepseek-v4-pro.yaml`：DeepSeek V4 Pro 配置样例。
 - `Prompt_article_interpretation.md`：AI 论文解读提示词。
-- `Prompt_Start_the_workflow.md`：面向 agent 的启动提示。
 - `AGENTS.md`：项目主控说明和协作规则。
